@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp rounded keyboard tray -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,34h56c4.4,0 8,3.6 8,8v24c0,4.4 -3.6,8 -8,8H26c-4.4,0 -8,-3.6 -8,-8V42c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Top row keys -->
+    <path
+        android:fillColor="#007AFF"
+        android:pathData="M26,42h8v7h-8zM37,42h8v7h-8zM48,42h8v7h-8zM59,42h8v7h-8zM70,42h12v7h-12z" />
+    <!-- Middle row keys -->
+    <path
+        android:fillColor="#5AC8FA"
+        android:pathData="M26,52h11v7h-11zM40,52h8v7h-8zM51,52h8v7h-8zM62,52h8v7h-8zM73,52h9v7h-9z" />
+    <!-- Spacebar -->
+    <path
+        android:fillColor="#007AFF"
+        android:pathData="M36,62h36v6h-36z" />
+</vector>

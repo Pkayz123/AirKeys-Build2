@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirKeys</string>
+    <string name="ime_name">AirKeys Keyboard</string>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="subtype_en_gb">English (UK)</string>
+
+    <string name="hero_subtitle">Smooth 90Hz iOS-inspired keyboard crafted for Galaxy A15</string>
+    <string name="section_setup">SETUP</string>
+    <string name="step_enable_title">1. Enable AirKeys</string>
+    <string name="step_enable_desc">Turn on AirKeys in On-screen keyboard settings</string>
+    <string name="step_select_title">2. Set as Active Keyboard</string>
+    <string name="step_select_desc">Switch your current input method to AirKeys</string>
+    <string name="status_done">Active</string>
+    <string name="status_pending">Tap</string>
+
+    <string name="section_test">TRY IT OUT</string>
+    <string name="test_hint">Tap here to test typing, emojis, long-press accents &amp; spacebar trackpad…</string>
+
+    <string name="section_appearance">APPEARANCE &amp; SIZE</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_auto">Auto</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="height_label">Keyboard Height</string>
+    <string name="height_compact">Compact</string>
+    <string name="height_normal">Standard</string>
+    <string name="height_tall">Tall</string>
+
+    <string name="section_behavior">TYPING &amp; FEEDBACK</string>
+    <string name="pref_emoji_strip">Top Quick Emoji Strip</string>
+    <string name="pref_haptics">Haptic Feedback</string>
+    <string name="pref_haptic_strength">Haptic Strength</string>
+    <string name="pref_sounds">Key Click Sounds</string>
+    <string name="pref_popups">Key Preview Popup</string>
+    <string name="pref_autocaps">Auto-Capitalization</string>
+    <string name="pref_double_space">Double-Space Period</string>
+    <string name="pref_clear_recents">Reset Quick Emojis to Default</string>
+    <string name="recents_cleared">Quick emojis reset</string>
+
+    <string name="voice_unavailable">No voice typing service found. Enable Google Voice Typing in Settings.</string>
+    <string name="emoji_recents_empty">Tap emojis to add them here</string>
+    <string name="footer_note">Tip: Press &amp; drag across the spacebar to scrub your cursor smoothly. Double-tap Shift for Caps Lock. Optionally add a licensed emoji TTF at assets/fonts/emoji.ttf to customize emoji art.</string>
+</resources>

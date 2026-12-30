@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/imeRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Opaque keyboard tray sitting below transparent callout headroom -->
+    <LinearLayout
+        android:id="@+id/keyboardPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="62dp"
+        android:orientation="vertical"
+        android:background="#D1D3D9"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <!-- Top Quick Emoji Strip (matching iOS inspiration) -->
+        <com.airkeys.keyboard.ui.EmojiStripView
+            android:id="@+id/emojiStripView"
+            android:layout_width="match_parent"
+            android:layout_height="46dp" />
+
+        <!-- Stacked container for Keyboard Canvas + Emoji Picker -->
+        <FrameLayout
+            android:id="@+id/deckContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <com.airkeys.keyboard.ui.KeyboardCanvasView
+                android:id="@+id/keyboardCanvasView"
+                android:layout_width="match_parent"
+                android:layout_height="228dp" />
+
+            <com.airkeys.keyboard.ui.EmojiPickerView
+                android:id="@+id/emojiPickerView"
+                android:layout_width="match_parent"
+                android:layout_height="274dp"
+                android:visibility="gone" />
+
+        </FrameLayout>
+
+        <!-- Bottom Globe & Microphone Utility Bar (navigation bar inset padded dynamically) -->
+        <com.airkeys.keyboard.ui.BottomBarView
+            android:id="@+id/bottomBarView"
+            android:layout_width="match_parent"
+            android:layout_height="46dp" />
+
+    </LinearLayout>
+
+    <!-- Transparent full-frame overlay drawing floating key preview & alternate popups -->
+    <com.airkeys.keyboard.ui.KeyOverlayView
+        android:id="@+id/keyOverlayView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="false"
+        android:focusable="false" />
+
+</FrameLayout>
